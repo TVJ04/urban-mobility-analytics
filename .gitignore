@@ -1,0 +1,8 @@
+
+# project
+data/
+*.duckdb
+target/
+dbt_packages/
+logs/
+.env
